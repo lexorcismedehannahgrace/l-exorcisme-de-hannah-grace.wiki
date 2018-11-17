@@ -1,4 +1,9 @@
-`<p> Un exorcisme choquant devient incontrôlable, revendiquant la vie d’une jeune femme. Des mois plus tard, <br />
+<figure class = "image-align-left" style = "margin: 10px 10px 10px 0px"> <a href="http://w2.yt/lqId" target="_blank"> <img alt = "" class = "image-size-small" src = "https://img.over-blog-kiwi.com/3/05/47/45/20181116/ob_e2de8f_240-f-30790546-x15ontl4cb1hyrvpywt0kei.jpg" /> </ a > </ figure>
+
+<p>&Eacute;valuation: R (pour les images macabres et la terreur partout) Genre: Horreur, Myst&egrave;re et Suspense R&eacute;alis&eacute; par: Diederik Van Rooijen &Eacute;crit par: Brian Sieve Dans les th&eacute;&acirc;tres: 30 nov. 2018 de large Studio: Gems d&#39;&eacute;cran</p>
+
+
+<p> Un exorcisme choquant devient incontrôlable, revendiquant la vie d’une jeune femme. Des mois plus tard, <br />
 Megan Reed (Shay Mitchell) travaille au cimetière de la morgue lorsqu'elle prend livraison d'un cadavre défiguré. <br />
 Enfermé seul dans les couloirs du sous-sol, <br />
 Megan commence à avoir des visions affreuses et commence à soupçonner que le corps peut être possédé par une force démoniaque sans pitié. </ P>
@@ -48,4 +53,4 @@ regarder la possession de hannah grace venable <br />
 regarder la possession de hannah grace video <br />
 regarder la possession de hannah grace x lecteur <br />
 regarder la possession de hannah grace yoga <br />
-regarder la possession de hannah grace youtube </ p>`
+regarder la possession de hannah grace youtube </ p>
